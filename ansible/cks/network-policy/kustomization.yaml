@@ -1,3 +1,4 @@
 resources:
   - setup.yaml
   - deny-all-ingress-network-policy.yaml
+  - backend-ingress-network-policy.yaml
