@@ -1,0 +1,6 @@
+resources:
+  - admin-user-clusterolebinding.yaml
+  - admin-user-serviceaccount.yaml
+  - restricted-user-serviceaccount.yaml
+  - restricted-user-clusterrole.yaml
+  - restricted-user-clusterrolebinding.yaml
