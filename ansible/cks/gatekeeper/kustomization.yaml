@@ -1,0 +1,4 @@
+resources:
+  - gatekeeper.yaml
+  - constraint-template-labels.yaml
+  - constraint-ns-labels.yaml

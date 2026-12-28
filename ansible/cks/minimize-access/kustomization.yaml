@@ -1,0 +1,4 @@
+resources:
+  - setup.yaml
+  - clusterrole.yaml
+  - rolebinding.yaml

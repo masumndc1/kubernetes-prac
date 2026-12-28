@@ -1,0 +1,3 @@
+resources:
+  - psa-namespace.yaml
+  - psa-non-violating-pod.yaml
