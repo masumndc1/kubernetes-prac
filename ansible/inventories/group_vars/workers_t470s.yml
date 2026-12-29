@@ -1,0 +1,5 @@
+---
+# get token from control node by
+# sudo cat /var/lib/rancher/k3s/server/node-token
+control_lan_ip: "192.168.2.7"
+k3s_token: K1059a6bccccf8c0f5e2f175ebb36b02dbda4f0ab41f1e15af2b678890db4911029::server:afa06cf19167142c090816413828681b
