@@ -1,0 +1,35 @@
+---
+- hosts: k3s_cluster
+  # hosts: lap-t460s:worker1-t460s:worker2-t460s:worker3-t460s:worker4-t460s:worker5-t460s
+  become: true
+  gather_facts: true
+
+  tasks:
+    - name: Install firewalld
+      apt:
+        name: 'firewalld'
+        state: latest
+        update_cache: yes
+      when: ansible_distribution == "Debian"
+
+    - name: add port 6444 and 6443 in firewall
+      firewalld:
+        port: "{{ item }}"
+        permanent: yes
+        state: enabled
+        immediate: true
+      loop:
+        - 6443/tcp
+        - 6444/tcp
+      when: ansible_distribution == "Debian"
+
+    - name: Disable Swap immediately
+      command: swapoff -a
+      when: ansible_swaptotal_mb > 0
+      changed_when: false
+
+    - name: Remove Swap entries from /etc/fstab
+      replace:
+        path: /etc/fstab
+        regexp: '^([^#\s]+\s+[^#\s]+\s+swap\s+.*)$'
+        replace: '# \1'
