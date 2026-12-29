@@ -12,11 +12,12 @@ workers
 [control_nodes]
 lap-macmini-lan
 lap-t460s
+lap-t470s
 
 [workers:children]
 laptops
 workers_t460s
-workers_lenovo
+workers_t470s
 
 [laptops]
 lap-macpro-lan
@@ -30,12 +31,12 @@ worker3-t460s
 worker4-t460s
 worker5-t460s
 
-[workers_lenovo]
-worker1-lenovo
-worker2-lenovo
-worker3-lenovo
-worker4-lenovo
-worker5-lenovo
+[workers_t470s]
+worker1-t470s
+worker2-t470s
+worker3-t470s
+worker4-t470s
+worker5-t470s
 
 [localhosts:vars]
 localhost ansible_connection=local
