@@ -1,4 +1,6 @@
 ---
+# get token from control node by
+# sudo cat /var/lib/rancher/k3s/server/node-token
 - hosts: workers
   become: true
   gather_facts: true
